@@ -22,8 +22,8 @@ A simple RAG (Retrieval-Augmented Generation) chatbot that lets you upload a PDF
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/vasanthi-02/rag-chatbot.git
-   cd rag-chatbot
+   git clone https://github.com/pallapugopichandu2-bit/RAG-chatbot.git
+   cd RAG-chatbot
    ```
 
 2. Install dependencies:
